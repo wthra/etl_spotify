@@ -8,6 +8,8 @@
 
 ## สถาปัตยกรรมข้อมูล (Data Architecture)
 
+![Spotify ETL pipeline architecture](docs/architecture.png)
+
 ```
 +-------------------------------------------------------------------------------------------+
 |  LANDING                                                                                  |
